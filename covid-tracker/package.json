@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "build": "node init && vue-cli-service build"
   },
   "dependencies": {
     "@tailwindcss/postcss7-compat": "^2.2.17",
